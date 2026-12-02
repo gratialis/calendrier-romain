@@ -1,0 +1,481 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@romcal/calendar.belgium':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.europe':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.albi':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.angers':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.auch':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.bayonne-lescar-oloron':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.beauvais':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.cahors':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.carcassonne-narbonne':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.coutances':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.creteil':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.gap-embrun':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.laval':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.lille':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.lourdes-sanctuary':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.lyon':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.mende':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.montauban':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.nanterre':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.nimes':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.pamiers':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.paris':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.perpignan-elne':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.rodez':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.saint-denis':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.saint-flour':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.strasbourg':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.tarbes-lourdes':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.france.toulouse':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.luxembourg':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      '@romcal/calendar.switzerland':
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))
+      romcal:
+        specifier: 3.0.0-dev.140
+        version: 3.0.0-dev.140(typescript@5.9.3)
+    devDependencies:
+      '@types/node':
+        specifier: ^22.18.12
+        version: 22.20.7
+      typescript:
+        specifier: ^5.9.3
+        version: 5.9.3
+
+packages:
+
+  '@romcal/calendar.belgium@3.0.0-dev.140':
+    resolution: {integrity: sha512-GLROJ7wyMObLb1UF4MPU/UAqeuSHYfwlAzNRRCI1uCsiGlYRlovK+Bs+3MppPrRkU/E4muck/eZhy0ge63m1bA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.europe@3.0.0-dev.140':
+    resolution: {integrity: sha512-T9UtYlhrYPdB2uV/x4MMabGhVuvs3qTijgx7WcppGx+sXpc8qvOq2Mmv6HxG9zruh+RmJcarX81UGMH1TrjlqA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.albi@3.0.0-dev.140':
+    resolution: {integrity: sha512-VpZdzzoo7vDXQ2ldZSnOHfu2BM5qbygnhdrhjKTy9YJG9zYiU6GZl+orHLfhsXVQxe0X40TeffAiOKfs5gGMIg==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.angers@3.0.0-dev.140':
+    resolution: {integrity: sha512-dBCI6No8TkoQdqN2NFakg53UHZ9SUPAlFCV55Cln95F7EunpMQEmSwoNa5QhlfKMK5ABwBxS7Q3ZeZuCCae0VQ==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.auch@3.0.0-dev.140':
+    resolution: {integrity: sha512-i19ZWLiTWt+1RJ26toeyMlKvxKYG/dgtDgvMV2U84mm6VJ32MJleSR2Qrkp4YLoXgF449nJBJqfwxCS4HqgquA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.bayonne-lescar-oloron@3.0.0-dev.140':
+    resolution: {integrity: sha512-sKGsKgmXHtlk7GsqUKprv6KqQHtaGsedZXErXuCoSLDJPKvTqysFkS875/jqUjoGxevI57hWrrxHWUZCjQwIEA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.beauvais@3.0.0-dev.140':
+    resolution: {integrity: sha512-YEZkRrAA2+szjM8ZWHVwBr7q+/Faf2DbTC67/e4MSv2w7m/1vgMieMDaT9fRAawwth5YLcGEAe0lRIPcK8yBmw==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.cahors@3.0.0-dev.140':
+    resolution: {integrity: sha512-dDj+ol/lHmYh1MSeh7Ae45wPAPDgLuXjeNNWBXx691BhbepaxhmF5n8qljLCQGox5eMfbIy8OFAP289VmBIj3w==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.carcassonne-narbonne@3.0.0-dev.140':
+    resolution: {integrity: sha512-hpDXDMJsnPDP4pdOLlaewrdh774KUCLiNsZ/yZrM2JzMmKdcKRWW5SJuX78upyWFy50DPynZ/12wDpTxDW5IjA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.coutances@3.0.0-dev.140':
+    resolution: {integrity: sha512-+RA0M5TmhZLXwgWerHBsrgLgobFLq1UubDHXoIR5ZMtuMMnc+BLO5t45BhdSG29R8r2596RQFZkKjej0aQaIUg==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.creteil@3.0.0-dev.140':
+    resolution: {integrity: sha512-Sh8/eSFqk9RKR6GojAd0IglevJmEqgTi1K5yp5jd9g/yHh9Vo6k3eTB2S2yde0+UvJcgiK6m1rsuXLolwCSE2A==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.gap-embrun@3.0.0-dev.140':
+    resolution: {integrity: sha512-PoPrpCa6mlSDcU9UMe0Wr70JuXKnmxyiwJVxmXsMUkqs/q8TWdKxJlrUajxDAmz+AxR/GktmRm8MXcPVW0m7rw==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.laval@3.0.0-dev.140':
+    resolution: {integrity: sha512-FDfgtbD8q0qefWbagd2HaGnB2qzBN4W2duVR6KbwIFkxaBJ+MLrvAXxsMIMNP+l1CPKdT8mhIZt2W61gNGwFqw==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.lille@3.0.0-dev.140':
+    resolution: {integrity: sha512-/8gao92xElG29hvcyho0nbekixVksorUULztSbyGTfY2FJHwMXvCXx7S8p1HkRS/L7WndcxtsL/iN0BkK+XpNw==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.lourdes-sanctuary@3.0.0-dev.140':
+    resolution: {integrity: sha512-gLy6zxbAfmHhARVdmFjyV6ppx6Mr+YocyyaIzywt1NxbN1Isj469SJLNF/ah8zmIqDq6ezsK8XmXeeSaM9AxBA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.lyon@3.0.0-dev.140':
+    resolution: {integrity: sha512-qI9BXFRa7RArjD02SdM4iRDjQ5QdTCnTyNwSQPWe6CmpZ4/eZJ9NdX0tSB/qMD6jLZSAc9ZWYEEUKcHehnYEuA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.mende@3.0.0-dev.140':
+    resolution: {integrity: sha512-lGnk32AEinnlbZo2sQHnuu/AvRGmtM4nM3fg+RxgQF/6gDOTVDvK3mZwYbD7SaLpbmJRy4YeqbuIeThDvRQ4HA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.montauban@3.0.0-dev.140':
+    resolution: {integrity: sha512-aXNOU2sdmsFYEsNUi86YvogCJJpYVj7tYCt4zQzzzui0I1K+yEF9Gr/bEfR68xE420PyUJwY99DFSCl4Skytyg==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.nanterre@3.0.0-dev.140':
+    resolution: {integrity: sha512-1w6hjwAfYYoqWtZzEqWAqQvihZ0i2SjcosPFg4kRmmuhjuMqXuqh4igMBTsXC59C+stysxtY/HTBnTMr/UH1Ag==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.nimes@3.0.0-dev.140':
+    resolution: {integrity: sha512-leYK3fREuimGqcBw3BywQFUTaFctn1aS1nx4DWC5kjyBJC0xnK5tNzZrMN4lZRTrmbxximWn8xl/yNiSJRTfyA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.pamiers@3.0.0-dev.140':
+    resolution: {integrity: sha512-T3oerqvBH8ZOURCDZVye8gjZpCd7zLwoHnVVMce7nA2KOwEIe75kuix2xqkpmvIjvSnIDDNkggUeoq5F/uSbcg==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.paris@3.0.0-dev.140':
+    resolution: {integrity: sha512-N+GNeLjjr+MO0dfjd+qW7CiaDk7l5s5nh8QlDe8VDBjv39CquHnBHYuxLUbA+TM2DyBHNjdOFKi39ddSoIEIDg==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.perpignan-elne@3.0.0-dev.140':
+    resolution: {integrity: sha512-StcQMGL+YARPPlLRaEirF8RI6++ajkOJnZMjf6g4lnk7l3jKo7KA40BVNfqAqLWHCkUv/OpVf7ss60k5/wkx1A==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.rodez@3.0.0-dev.140':
+    resolution: {integrity: sha512-5IBCA6HF5vWX6RLwO+CNPpLeqjgWQEWi6APwnJX1dLX8fnbU/5Edg1kl7bs/naStWebbYhW8Jt2+hR3lcGP3AA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.saint-denis@3.0.0-dev.140':
+    resolution: {integrity: sha512-WpZXCygdTFQmZsNid0aVDg/YI4glJrjf2STFx6OE+ZZmSm+42Gbtzm/KfqqO6kHW414xEAnd3CaBX8dxCzU9fg==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.saint-flour@3.0.0-dev.140':
+    resolution: {integrity: sha512-BVyl7zmSPkx5Gsymhwj6RlluMavGyzNXyyQLBS6vPoiSwXUP4TrcuwFSquq6PEFjE+d/1c5AIi8yKVhxQ0TGtQ==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.strasbourg@3.0.0-dev.140':
+    resolution: {integrity: sha512-XoVjSFoG/ZriSyqKfgjjQXCkIeyj//2Z+el5W2kLRK39cHVNmXA/Hn0lqeTKK6uM5XI+z0HUd1hSe+5L86WklQ==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.tarbes-lourdes@3.0.0-dev.140':
+    resolution: {integrity: sha512-8znSjgyGxHKljwrE+3GvSiTmQvnGyKYyWmOS+tZ9c4GzP2RgGtzDgBJx9mfhWJHS76EjiXTWSIaa2HP8mSqCLQ==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france.toulouse@3.0.0-dev.140':
+    resolution: {integrity: sha512-GDL3yzYHB8Q5kZ1d3/Rr9v/JPacZvdHvN+cP/4RMmGkFaiMmK9pWCQNzXZUgNgcknaYC1mk7YV9tuVzhJf5x7g==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.france@3.0.0-dev.140':
+    resolution: {integrity: sha512-7KCZSFTA6r8CLghZT0QW4G4RExgiCEvQdwBy0EdS9p8acOwwugwMQsoWu9UF7IbcpmabgwVa7E9zpZn18So3BQ==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.luxembourg@3.0.0-dev.140':
+    resolution: {integrity: sha512-FzlaP5VSgDuNJGOVZQvbB+gZj6kLt7zJNOZ1kdJ2m/eHYpgvaYsbEB3UjsQ0k1hoq6CTblgBZar9IbJTXTN3yA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@romcal/calendar.switzerland@3.0.0-dev.140':
+    resolution: {integrity: sha512-7vqbm3gHffxcqDeCY9YmSPeX8AkUF2+JiywOMV26QjKyP8zVhm+7adGsdGgegqdo4N5vTL5MJDm53f5C+MqECA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      romcal: 3.0.0-dev.140
+
+  '@types/node@22.20.7':
+    resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
+
+  i18next@26.7.2:
+    resolution: {integrity: sha512-RsOY3BeaCDdkk52NeJSFAXELQ2rQXBO/tOub6L8ue2ICPfR/FRDWDOfEDg4xMPd1SqO5goVYQ6i72qWEUB/PPw==}
+    peerDependencies:
+      typescript: ^5 || ^6 || ^7
+    peerDependenciesMeta:
+      typescript:
+        optional: true
+
+  romcal@3.0.0-dev.140:
+    resolution: {integrity: sha512-cKezAB70hfcT8g0vM9wajFC3LzN3W47YrB2gqn8xkV8uvBs9C8bDSunay0fiiS889tCAb6JATGUL0VuYH73+sw==}
+    engines: {node: '>=18.0.0'}
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+  undici-types@6.21.0:
+    resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
+
+snapshots:
+
+  '@romcal/calendar.belgium@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.europe@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.albi@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.angers@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.auch@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.bayonne-lescar-oloron@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.beauvais@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.cahors@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.carcassonne-narbonne@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.coutances@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.creteil@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.gap-embrun@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.laval@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.lille@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.lourdes-sanctuary@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.lyon@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.mende@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.montauban@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.nanterre@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.nimes@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.pamiers@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.paris@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.perpignan-elne@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.rodez@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.saint-denis@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.saint-flour@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.strasbourg@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.tarbes-lourdes@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france.toulouse@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.france@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.luxembourg@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@romcal/calendar.switzerland@3.0.0-dev.140(romcal@3.0.0-dev.140(typescript@5.9.3))':
+    dependencies:
+      romcal: 3.0.0-dev.140(typescript@5.9.3)
+
+  '@types/node@22.20.7':
+    dependencies:
+      undici-types: 6.21.0
+
+  i18next@26.7.2(typescript@5.9.3):
+    optionalDependencies:
+      typescript: 5.9.3
+
+  romcal@3.0.0-dev.140(typescript@5.9.3):
+    dependencies:
+      i18next: 26.7.2(typescript@5.9.3)
+    transitivePeerDependencies:
+      - typescript
+
+  typescript@5.9.3: {}
+
+  undici-types@6.21.0: {}

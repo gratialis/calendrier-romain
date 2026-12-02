@@ -1,0 +1,28 @@
+id,mois,jour,nom,rang,titre,couleur,statut,source
+# Référence : Propre de la Liturgie des Heures de l'Église de Vannes (LH 1984), confirmé par la Congrégation pour le Culte divin le 2 août 1984 (Prot. CD 1695/83). Sans rang indiqué : mémoire facultative.,,,,,,,,
+# Seulement les Célébrations de tout le diocèse : les « fêtes propres à certains lieux » de LH 1984 (Brigitte, Jacut, David, Guénolé, Pol, Brieuc, Goal, Mériadec, Hervé, Méen, Alban, Noyale, Thuriau, Gonéry, Samson, Guénin, Cado, Clair, Gobrien, Malo, Bieuzy, Tugdual, Corentin, Guigner, Judicaël) n'y sont pas.,,,,,,,,
+# Saint Louis-Marie Grignion de Montfort (28 avril, sans rang dans LH 1984) : déjà mémoire facultative au calendrier général, pas de ligne.,,,,,,,,
+,1,5,"Saint Convoïon, abbé",mémoire facultative,,blanc,confirmé,LH 1984
+,1,27,"Bienheureux Julien Maunoir, prêtre",mémoire facultative,,blanc,confirmé,LH 1984
+,1,29,"Saint Gildas, abbé",mémoire,,blanc,confirmé,LH 1984
+,3,1,"Saint Aubin, évêque",mémoire facultative,,blanc,confirmé,LH 1984
+,3,17,Dédicace de la cathédrale de Vannes,fête,dédicace de la cathédrale,blanc,confirmé,LH 1984 (à la cathédrale : solennité)
+vincent_ferrer_priest,5,5,"Saint Vincent Ferrier, prêtre, patron secondaire du diocèse",mémoire,patron secondaire du diocèse,blanc,confirmé,LH 1984 (à Vannes : fête)
+,5,10,"Bienheureux Pierre-René Rogue, prêtre et martyr",mémoire,,rouge,confirmé,LH 1984
+ivo_of_kermartin_priest,5,19,"Saint Yves, prêtre, patron secondaire de la Bretagne",mémoire,,blanc,confirmé,LH 1984
+,5,21,"Saint Patern, évêque de Vannes, patron du diocèse",fête,patron principal du diocèse,blanc,confirmé,LH 1984
+,5,24,"Saints Donatien et Rogatien, premiers martyrs d’Armorique",mémoire facultative,,rouge,confirmé,LH 1984
+,6,23,"Saint Bili, évêque de Vannes et martyr",mémoire facultative,,rouge,confirmé,LH 1984
+,6,25,"Saint Salomon, martyr",mémoire facultative,,rouge,confirmé,LH 1984
+joachim_and_anne_parents_of_mary,7,26,"Sainte Anne, mère de la Vierge Marie, patronne de la Bretagne",fête,patron de la région,blanc,confirmé,LH 1984
+,7,27,"Saint Joachim, père de la Vierge Marie",mémoire facultative,,blanc,confirmé,LH 1984
+,7,28,"Les Sept Saints évêques, pères de la Bretagne",mémoire,,blanc,confirmé,LH 1984
+,8,16,"Saint Armel, ermite",mémoire facultative,,blanc,confirmé,LH 1984
+,8,30,"Sainte Jeanne Jugan, vierge",mémoire facultative,,blanc,confirmé,LH 1984 (bienheureuse en 1984 ; canonisée en 2009)
+,9,28,"Bienheureux Charles de Blois, duc de Bretagne",mémoire facultative,,blanc,confirmé,LH 1984
+,10,5,"Saint Maurice, abbé",mémoire facultative,,blanc,confirmé,LH 1984
+,11,3,"Saint Guenhaël, abbé",mémoire facultative,,blanc,confirmé,LH 1984
+,11,5,"Bienheureuse Françoise d’Amboise, religieuse",mémoire facultative,,blanc,confirmé,LH 1984
+,11,6,"Saint Melaine, évêque",mémoire facultative,,blanc,confirmé,LH 1984
+,11,7,"Saint Iltud, abbé",mémoire facultative,,blanc,à vérifier,Absent de LH 1984 ; dans le tableau du Missel
+,11,27,"Saint Goustan, moine",mémoire facultative,,blanc,confirmé,LH 1984 (le tableau du calendrier dit 17 : coquille, la notice dit 27)
