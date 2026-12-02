@@ -2,8 +2,6 @@
 
 Quel jour l'Église célèbre-t-elle ? Ce dépôt répond pour le **Missel actuel**, en français.
 
-Pour le Missel de 1962, voir `calendrier-1962`.
-
 ## Ce qu'on y trouve
 
 - **33 calendriers** : la France, 27 diocèses, le sanctuaire de Lourdes, la Belgique, le Luxembourg, la Suisse et l'Europe.
