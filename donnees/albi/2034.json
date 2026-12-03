@@ -1,6 +1,6 @@
 {
 "2034-01-01": {"nom":"Sainte Marie, Mère de Dieu","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
-"2034-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Naziance († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
+"2034-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Nazianze († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
 "2034-01-03": {"nom":"3 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":["Saint Nom de Jésus","Sainte Geneviève, vierge"]},
 "2034-01-04": {"nom":"4 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
 "2034-01-05": {"nom":"5 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
@@ -166,7 +166,7 @@
 "2034-06-14": {"nom":"Mercredi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
 "2034-06-15": {"nom":"Jeudi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
 "2034-06-16": {"nom":"Sacré-Cœur de Jésus","rang":"solennité","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
-"2034-06-17": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
+"2034-06-17": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":["Sainte Émilie de Vialar, vierge"]},
 "2034-06-18": {"nom":"Onzième dimanche du Temps Ordinaire","rang":"dimanche","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":[]},
 "2034-06-19": {"nom":"Lundi de la onzième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":["Saint Romuald, anachorète et père des moines Camaldules"]},
 "2034-06-20": {"nom":"Mardi de la onzième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":[]},

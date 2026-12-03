@@ -1,6 +1,6 @@
 {
 "2034-01-01": {"nom":"Sainte Marie, Mère de Dieu","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
-"2034-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Naziance († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
+"2034-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Nazianze († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
 "2034-01-03": {"nom":"Sainte Geneviève, vierge, patronne secondaire du diocèse de Créteil","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":true,"facultatives":[]},
 "2034-01-04": {"nom":"4 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":["Saint Nom de Jésus"]},
 "2034-01-05": {"nom":"5 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":2,"propre":false,"facultatives":[]},

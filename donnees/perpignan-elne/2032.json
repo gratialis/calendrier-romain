@@ -1,6 +1,6 @@
 {
 "2032-01-01": {"nom":"Sainte Marie, Mère de Dieu","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
-"2032-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Naziance († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
+"2032-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Nazianze († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
 "2032-01-03": {"nom":"3 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":["Saint Nom de Jésus","Sainte Geneviève, vierge"]},
 "2032-01-04": {"nom":"Épiphanie du Seigneur","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":3,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-01-05": {"nom":"Lundi après l’Épiphanie","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":3,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
@@ -155,7 +155,7 @@
 "2032-06-02": {"nom":"Mercredi de la neuvième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":9,"annee":"A","psautier":1,"propre":false,"facultatives":["Saints Marcellin et Pierre, martyrs","Saint Pothin, évêque, Sainte Blandine, vierge, et leurs compagnons, martyrs"]},
 "2032-06-03": {"nom":"Saints Charles Lwanga et ses douze compagnons, martyrs","rang":"mémoire","couleurs":["rouge"],"temps":"Temps ordinaire","semaine":9,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
 "2032-06-04": {"nom":"Sacré-Cœur de Jésus","rang":"solennité","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":9,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
-"2032-06-05": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":9,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
+"2032-06-05": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":9,"annee":"A","psautier":1,"propre":false,"facultatives":["Saint Boniface, évêque et martyr"]},
 "2032-06-06": {"nom":"Dixième dimanche du Temps Ordinaire","rang":"dimanche","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-06-07": {"nom":"Lundi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-06-08": {"nom":"Mardi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},

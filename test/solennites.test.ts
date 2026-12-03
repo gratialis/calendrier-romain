@@ -91,12 +91,13 @@ test("Vannes 2035: Saint Joseph takes 17 March; the dedication of the cathedral,
   assert.match(principal("vannes", "2034-03-17").name, /^Dédicace de la cathédrale/);
 });
 
-test("an impeded proper solemnity moves to the next free day (universal norms, no. 60)", () => {
-  // Lyon 2030: 28 June is the Sacred Heart, 29 Peter and Paul, 30 a Sunday.
+test("an impeded proper solemnity moves to the closest free day (universal norms, no. 60)", () => {
+  // Lyon 2030: 28 June is the Sacred Heart, 29 Peter and Paul, 30 a Sunday: Thursday 27 is closer than Monday 1 July.
   assert.equal(principal("lyon", "2030-06-28").id, "most_sacred_heart_of_jesus");
-  assert.equal(principal("lyon", "2030-07-01").id, "irenaeus_of_lyon_bishop");
+  assert.deepEqual(datesDe("lyon", "irenaeus_of_lyon_bishop", 2030), ["2030-06-27"]);
+  assert.equal(principal("lyon", "2030-06-27").id, "irenaeus_of_lyon_bishop");
   assert.deepEqual(datesDe("lyon", "irenaeus_of_lyon_bishop", 2031), ["2031-06-28"]);
-  // Paris and Nanterre 2027: 3 January is the Epiphany.
+  // Paris and Nanterre 2027: 3 January is the Epiphany. 2 and 4 are as close: the following day is kept.
   for (const id of ["paris", "nanterre"]) {
     assert.equal(principal(id, "2027-01-03").id, "epiphany_of_the_lord", id);
     assert.equal(principal(id, "2027-01-04").id, "genevieve_of_paris_virgin", id);
@@ -104,8 +105,30 @@ test("an impeded proper solemnity moves to the next free day (universal norms, n
   // Lourdes sanctuary: 11 February is Ash Wednesday in 2032, the 1st Sunday of Lent in 2035.
   assert.equal(principal("lourdes-sanctuary", "2032-02-11").id, "ash_wednesday");
   assert.equal(principal("lourdes-sanctuary", "2032-02-12").id, "our_lady_of_lourdes");
+  // A Sunday of Lent: the following Monday (no. 5).
   assert.equal(principal("lourdes-sanctuary", "2035-02-11").id, "lent_1_sunday");
   assert.equal(principal("lourdes-sanctuary", "2035-02-12").id, "our_lady_of_lourdes");
+});
+
+test("the Immaculate Heart of Mary leaves the other memorial of the day as an optional one (Notification of 8 December 1998)", () => {
+  const facultatives = (id: string, iso: string) => jourLisible(jours[id]?.[iso] ?? [], []).facultatives;
+  for (const [iso, nom] of [["2026-06-13", /Saint Antoine/], ["2027-06-05", /Saint Boniface/], ["2031-06-21", /Saint Louis de Gonzague/]] as const) {
+    assert.equal(principal("france", iso).id, "immaculate_heart_of_mary", iso);
+    assert.equal(facultatives("france", iso).length, 1, iso);
+    assert.match(facultatives("france", iso)[0] ?? "", nom, iso);
+  }
+  // A proper memorial too: Saint Émilie de Vialar in Albi; in Toulouse, Saint Aventin holds 13 June.
+  assert.match(facultatives("albi", "2034-06-17").join(), /Vialar/);
+  assert.match(facultatives("toulouse", "2026-06-13").join(), /^Saint Aventin[^;]*$/);
+  assert.equal(facultatives("toulouse", "2026-06-13").length, 1);
+});
+
+test("a memorial never removes a Sunday (Toulouse, Saint Aventin, 13 June)", () => {
+  for (const iso of ["2027-06-13", "2032-06-13"]) {
+    assert.deepEqual(jourLisible(jours.toulouse?.[iso] ?? [], []), jourLisible(jours.france?.[iso] ?? [], []), iso);
+    assert.equal(principal("toulouse", iso).rank, "SUNDAY", iso);
+  }
+  assert.equal(principal("toulouse", "2028-06-13").id, "aventin_of_larboust_martyr");
 });
 
 test("an optional solemnity on an Ordinary Sunday is kept next to it (Nîmes, dedication of churches, 14 November)", () => {
@@ -135,4 +158,8 @@ test("le Jeudi saint : blanc, Triduum pascal, comme le Vendredi saint", () => {
     const jour = jourLisible(jours.france?.[iso] ?? [], []);
     assert.deepEqual([jour.nom, jour.rang, jour.couleurs, jour.temps], ["Jeudi Saint", "triduum", ["blanc"], "Triduum pascal"], iso);
   }
+});
+
+test("saint Grégoire de Nazianze, pas « Naziance »", () => {
+  assert.match(jourLisible(jours.france?.["2026-01-02"] ?? [], []).nom, /Nazianze/);
 });

@@ -1,6 +1,6 @@
 {
 "2031-01-01": {"nom":"Sainte Marie, Mère de Dieu","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":1,"propre":false,"facultatives":[]},
-"2031-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Naziance († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":1,"propre":false,"facultatives":[]},
+"2031-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Nazianze († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":1,"propre":false,"facultatives":[]},
 "2031-01-03": {"nom":"3 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":1,"propre":false,"facultatives":["Saint Nom de Jésus","Sainte Geneviève, vierge"]},
 "2031-01-04": {"nom":"Saint Ferréol, évêque","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"C","psautier":1,"propre":true,"facultatives":[]},
 "2031-01-05": {"nom":"Épiphanie du Seigneur","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":3,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
@@ -170,7 +170,7 @@
 "2031-06-18": {"nom":"Mercredi de la onzième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":[]},
 "2031-06-19": {"nom":"Jeudi de la onzième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":["Saint Romuald, anachorète et père des moines Camaldules"]},
 "2031-06-20": {"nom":"Sacré-Cœur de Jésus","rang":"solennité","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":[]},
-"2031-06-21": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":[]},
+"2031-06-21": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":11,"annee":"C","psautier":3,"propre":false,"facultatives":["Saint Louis de Gonzague, religieux Jésuite"]},
 "2031-06-22": {"nom":"Douzième dimanche du Temps Ordinaire","rang":"dimanche","couleurs":["vert"],"temps":"Temps ordinaire","semaine":12,"annee":"C","psautier":4,"propre":false,"facultatives":[]},
 "2031-06-23": {"nom":"Lundi de la douzième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":12,"annee":"C","psautier":4,"propre":false,"facultatives":[]},
 "2031-06-24": {"nom":"Nativité de Saint Jean le Baptiste","rang":"solennité","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":12,"annee":"C","psautier":4,"propre":false,"facultatives":[]},

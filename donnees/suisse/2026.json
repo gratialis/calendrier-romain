@@ -1,6 +1,6 @@
 {
 "2026-01-01": {"nom":"Sainte Marie, Mère de Dieu","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
-"2026-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Naziance († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
+"2026-01-02": {"nom":"Saints Basile le Grand († 379) et Grégoire de Nazianze († 390), évêques et docteurs de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
 "2026-01-03": {"nom":"3 janvier, temps de Noël","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":2,"annee":"A","psautier":1,"propre":false,"facultatives":["Saint Nom de Jésus"]},
 "2026-01-04": {"nom":"Épiphanie du Seigneur","rang":"solennité","couleurs":["blanc"],"temps":"Noël","semaine":3,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2026-01-05": {"nom":"Lundi après l’Épiphanie","rang":"férie","couleurs":["blanc"],"temps":"Noël","semaine":3,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
@@ -162,7 +162,7 @@
 "2026-06-10": {"nom":"Mercredi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2026-06-11": {"nom":"Saint Barnabé, apôtre","rang":"mémoire","couleurs":["rouge"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2026-06-12": {"nom":"Sacré-Cœur de Jésus","rang":"solennité","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
-"2026-06-13": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
+"2026-06-13": {"nom":"Cœur immaculé de Marie","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":["Saint Antoine, prêtre et docteur de l’Église"]},
 "2026-06-14": {"nom":"Onzième dimanche du Temps Ordinaire","rang":"dimanche","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"A","psautier":3,"propre":false,"facultatives":[]},
 "2026-06-15": {"nom":"Lundi de la onzième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"A","psautier":3,"propre":false,"facultatives":[]},
 "2026-06-16": {"nom":"Mardi de la onzième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":11,"annee":"A","psautier":3,"propre":false,"facultatives":[]},

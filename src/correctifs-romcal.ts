@@ -2,8 +2,8 @@
 //
 // romcal drops some solemnities instead of keeping or transferring them:
 // - a memorial marked `allowSimilarRankItems` (Immaculate Heart of Mary) is sorted before a
-//   solemnity or a feast of the same day, which then disappears (John the Baptist 2028, Peter and
-//   Paul 2030, Saints Pothinus and Blandina in Lyon 2035);
+//   solemnity, a feast or a Sunday of the same day, which then disappears (John the Baptist 2028,
+//   Peter and Paul 2030, Saints Pothinus and Blandina in Lyon 2035, the Sunday of 13 June 2027 in Toulouse);
 // - a solemnity impeded by a day of higher or equal precedence is dropped, never transferred
 //   (universal norms, no. 60): Sacred Heart and John the Baptist 2033, Saint Irenaeus in Lyon 2030,
 //   Saint Genevieve in Paris 2027, Our Lady of Lourdes at the sanctuary 2032 and 2035;
@@ -13,13 +13,14 @@
 //   date is unknown, on an Ordinary Sunday);
 // - the weekdays of Holy Week are PRIVILEGED_WEEKDAY_9 instead of no. 2 of the Table, so a solemnity
 //   moved there wins over them (Saint Joseph on Holy Tuesday 2008).
+// - when the Immaculate Heart of Mary meets another obligatory memorial, both stay obligatory.
 // And it shows Holy Thursday as a Lenten weekday; its Triduum part comes second, ignored by `encoder`.
 import { LiturgicalDay, LiturgicalDayConfig, RomcalConfig } from "romcal";
 import type { DateDefException, DateDefExtended, FullDateDefinition, LiturgicalCalendar, LiturgicalDayDef, Precedence, Romcal, RomcalBundleObject } from "romcal";
 
 /**
  * Exceptions to no. 60 decided by the Dicastery for Divine Worship: when impeded by one of these
- * days, the solemnity is anticipated to the free day before instead of moving to the day after.
+ * days, the solemnity is anticipated to the free day before, even when the day after is as close.
  * John the Baptist after the Sacred Heart on 24 June: anticipated to 23 June in 2022 (Dicastery
  * notification, followed by the AELF) and again in 2033, the same calendar.
  */
@@ -59,6 +60,26 @@ export async function corrigerDefinitions(romcal: Romcal): Promise<void> {
 export async function corrigerJours(jours: LiturgicalCalendar, romcal: Romcal, calendrier: RomcalBundleObject, annee: number): Promise<void> {
   corrigerJeudiSaint(jours);
   await retablirCelebrations(jours, romcal, calendrier, annee);
+  rendreFacultatives(jours);
+}
+
+/**
+ * The other obligatory memorial of the day of the Immaculate Heart of Mary is kept as an optional
+ * one that year (Congregation for Divine Worship, notification of 8 December 1998, Prot. 2671/98/L).
+ * The notification makes both optional; the Immaculate Heart stays first, as the AELF shows it.
+ * romcal lists the other memorials in order: the first is the one the day would have had.
+ */
+function rendreFacultatives(jours: LiturgicalCalendar): void {
+  for (const [iso, celebrations] of Object.entries(jours)) {
+    if (celebrations[0]?.id !== "immaculate_heart_of_mary") continue;
+    // romcal's Rank is an enum it does not export: its values are compared as the strings they are.
+    const i = celebrations.findIndex((c: { rank: string }, n) => n > 0 && c.rank === "MEMORIAL");
+    const autre = celebrations[i];
+    if (!autre) continue;
+    // A plain copy, as for Holy Thursday; the name is a getter in romcal.
+    const facultative = { ...autre, name: autre.name, rank: "OPTIONAL_MEMORIAL", isOptional: true } as unknown as LiturgicalDay;
+    jours[iso] = celebrations.map((c, n) => (n === i ? facultative : c));
+  }
 }
 
 /**
@@ -86,15 +107,14 @@ function corrigerJeudiSaint(jours: LiturgicalCalendar): void {
 }
 
 /**
- * Every solemnity or feast of the calendar missing from the year is put back at its date when no
- * day of higher or equal precedence holds it: a memorial cannot remove them. Held there, a
- * solemnity moves to the next free day (no. 60), or the previous one for the exceptions of
- * ANTICIPEES, and a feast is omitted that year. The restored celebration is built by romcal
+ * Every solemnity, feast or Sunday of the calendar missing from the year is put back at its date
+ * when no day of higher or equal precedence holds it: a memorial cannot remove them. Held there, a
+ * solemnity moves to the closest free day (see jourLibre), and a feast or a Sunday is omitted that year. The restored celebration is built by romcal
  * itself, on the season, week and cycles of its new day.
  */
 async function retablirCelebrations(jours: LiturgicalCalendar, romcal: Romcal, calendrier: RomcalBundleObject, annee: number): Promise<void> {
   const definitions = Object.values(await romcal.getAllDefinitions())
-    .filter((d: { rank: string }) => d.rank === "SOLEMNITY" || d.rank === "FEAST")
+    .filter((d: { rank: string }) => ["SOLEMNITY", "FEAST", "SUNDAY"].includes(d.rank))
     .sort((a, b) => preseance(a) - preseance(b));
   const omises = new Set<string>();
   let configuration: LiturgicalDayConfig | undefined;
@@ -111,7 +131,7 @@ async function retablirCelebrations(jours: LiturgicalCalendar, romcal: Romcal, c
     let iso = prevue && jours[prevue] ? prevue : null;
     const occupant = iso && jours[iso]?.[0];
     if (iso && prevue && occupant && preseance(occupant) <= preseance(def)) {
-      iso = solennite ? jourLibre(jours, prevue, ANTICIPEES[def.id]?.includes(occupant.id) ? -1 : 1) : null;
+      iso = solennite ? jourLibre(jours, prevue, sensDuReport(def.id, occupant)) : null;
     }
     if (!iso) {
       if (solennite) throw new Error(`${annee} : ${def.id} (${prevue}) sans jour libre dans l'année`);
@@ -150,12 +170,27 @@ function dateAttendue(def: FullDateDefinition, configuration: LiturgicalDayConfi
   return resultat?.toISOString().slice(0, 10) ?? null;
 }
 
-/** First free day after `iso` (pas = 1) or before it (pas = -1), within the year. */
-function jourLibre(jours: LiturgicalCalendar, iso: string, pas: number): string | null {
-  for (let d = decaler(iso, pas); jours[d]; d = decaler(d, pas)) {
-    if (estLibre(jours[d] ?? [])) return d;
+/**
+ * Where to look for the free day of a solemnity impeded by `occupant`: before (-1), after (1) or both.
+ * A Sunday of Advent, Lent or Easter sends it to the following Monday, Palm Sunday excepted (no. 5).
+ */
+function sensDuReport(id: string, occupant: LiturgicalDay): number[] {
+  if (ANTICIPEES[id]?.includes(occupant.id)) return [-1];
+  const { rank, periods }: { rank: string; periods: readonly string[] } = occupant;
+  return rank === "SUNDAY" && !periods.includes("HOLY_WEEK") ? [1] : [1, -1];
+}
+
+/**
+ * The free day closest to `iso` (no. 60), within the year. The norms do not say which one to take
+ * at the same distance: the first of `sens`, the following day.
+ */
+function jourLibre(jours: LiturgicalCalendar, iso: string, sens: number[]): string | null {
+  for (let n = 1; ; n++) {
+    const candidats = sens.map((s) => decaler(iso, s * n)).filter((d) => jours[d]);
+    if (!candidats.length) return null;
+    const libre = candidats.find((d) => estLibre(jours[d] ?? []));
+    if (libre) return libre;
   }
-  return null;
 }
 
 function decaler(iso: string, n: number): string {
