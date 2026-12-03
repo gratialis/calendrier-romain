@@ -14,6 +14,7 @@
 // - the weekdays of Holy Week are PRIVILEGED_WEEKDAY_9 instead of no. 2 of the Table, so a solemnity
 //   moved there wins over them (Saint Joseph on Holy Tuesday 2008).
 // - when the Immaculate Heart of Mary meets another obligatory memorial, both stay obligatory.
+// - an obligatory memorial on a weekday of Lent is optional, but keeps its rank of memorial.
 // And it shows Holy Thursday as a Lenten weekday; its Triduum part comes second, ignored by `encoder`.
 import { LiturgicalDay, LiturgicalDayConfig, RomcalConfig } from "romcal";
 import type { DateDefException, DateDefExtended, FullDateDefinition, LiturgicalCalendar, LiturgicalDayDef, Precedence, Romcal, RomcalBundleObject } from "romcal";
@@ -64,21 +65,26 @@ export async function corrigerJours(jours: LiturgicalCalendar, romcal: Romcal, c
 }
 
 /**
- * The other obligatory memorial of the day of the Immaculate Heart of Mary is kept as an optional
- * one that year (Congregation for Divine Worship, notification of 8 December 1998, Prot. 2671/98/L).
- * The notification makes both optional; the Immaculate Heart stays first, as the AELF shows it.
- * romcal lists the other memorials in order: the first is the one the day would have had.
+ * Obligatory memorials that may only be celebrated as optional ones take that rank:
+ * - on a weekday of Lent (universal norms, no. 14): romcal marks them optional, under the rank of
+ *   an obligatory memorial;
+ * - the other memorial of the day of the Immaculate Heart of Mary (Congregation for Divine Worship,
+ *   notification of 8 December 1998, Prot. 2671/98/L). The notification makes both optional; the
+ *   Immaculate Heart stays first, as the AELF shows it. romcal lists the other memorials in order:
+ *   the first is the one the day would have had.
  */
 function rendreFacultatives(jours: LiturgicalCalendar): void {
   for (const [iso, celebrations] of Object.entries(jours)) {
-    if (celebrations[0]?.id !== "immaculate_heart_of_mary") continue;
     // romcal's Rank is an enum it does not export: its values are compared as the strings they are.
-    const i = celebrations.findIndex((c: { rank: string }, n) => n > 0 && c.rank === "MEMORIAL");
-    const autre = celebrations[i];
-    if (!autre) continue;
-    // A plain copy, as for Holy Thursday; the name is a getter in romcal.
-    const facultative = { ...autre, name: autre.name, rank: "OPTIONAL_MEMORIAL", isOptional: true } as unknown as LiturgicalDay;
-    jours[iso] = celebrations.map((c, n) => (n === i ? facultative : c));
+    const estMemoire = (c: { rank: string }, n: number) => n > 0 && c.rank === "MEMORIAL";
+    const concurrente = celebrations[0]?.id === "immaculate_heart_of_mary" ? celebrations.findIndex(estMemoire) : -1;
+    if (!celebrations.some(estMemoire)) continue;
+    jours[iso] = celebrations.map((c, n) =>
+      estMemoire(c, n) && (c.isOptional || n === concurrente)
+        ? // A plain copy, as for Holy Thursday; the name is a getter in romcal.
+          ({ ...c, name: c.name, rank: "OPTIONAL_MEMORIAL", isOptional: true } as unknown as LiturgicalDay)
+        : c,
+    );
   }
 }
 

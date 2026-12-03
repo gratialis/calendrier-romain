@@ -123,6 +123,19 @@ test("the Immaculate Heart of Mary leaves the other memorial of the day as an op
   assert.equal(facultatives("toulouse", "2026-06-13").length, 1);
 });
 
+test("an obligatory memorial on a weekday of Lent is an optional one (universal norms, no. 14)", () => {
+  const jour = (iso: string) => jourLisible(jours.france?.[iso] ?? [], []);
+  // 7 March 2026 and 23 February 2026 are weekdays of Lent.
+  assert.equal(jour("2026-03-07").rang, "férie");
+  assert.match(jour("2026-03-07").facultatives.join(), /Perpétue/);
+  assert.match(jour("2026-02-23").facultatives.join(), /Polycarpe/);
+  // Out of Lent, it stays the celebration of the day; on Ash Wednesday and in Holy Week, it is omitted.
+  assert.equal(jour("2026-02-10").rang, "mémoire");
+  for (const [iso, j] of Object.entries(jours.france ?? {})) {
+    if (j[0]?.periods.some((p) => String(p) === "HOLY_WEEK") || j[0]?.id === "ash_wednesday") assert.deepEqual(jour(iso).facultatives, [], iso);
+  }
+});
+
 test("a memorial never removes a Sunday (Toulouse, Saint Aventin, 13 June)", () => {
   for (const iso of ["2027-06-13", "2032-06-13"]) {
     assert.deepEqual(jourLisible(jours.toulouse?.[iso] ?? [], []), jourLisible(jours.france?.[iso] ?? [], []), iso);
