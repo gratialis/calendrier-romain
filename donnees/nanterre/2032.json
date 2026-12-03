@@ -52,7 +52,7 @@
 "2032-02-20": {"nom":"Vendredi de la première semaine de Carême","rang":"férie","couleurs":["violet"],"temps":"Carême","semaine":1,"annee":"A","psautier":1,"propre":false,"facultatives":[]},
 "2032-02-21": {"nom":"Samedi de la première semaine de Carême","rang":"férie","couleurs":["violet"],"temps":"Carême","semaine":1,"annee":"A","psautier":1,"propre":false,"facultatives":["Saint Pierre Damien, évêque d’Ostie, docteur de l’Église"]},
 "2032-02-22": {"nom":"Deuxième dimanche de Carême","rang":"dimanche","couleurs":["violet"],"temps":"Carême","semaine":2,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
-"2032-02-23": {"nom":"Lundi de la deuxième semaine de Carême","rang":"férie","couleurs":["violet"],"temps":"Carême","semaine":2,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
+"2032-02-23": {"nom":"Lundi de la deuxième semaine de Carême","rang":"férie","couleurs":["violet"],"temps":"Carême","semaine":2,"annee":"A","psautier":2,"propre":false,"facultatives":["Saint Polycarpe, évêque et martyr"]},
 "2032-02-24": {"nom":"Mardi de la deuxième semaine de Carême","rang":"férie","couleurs":["violet"],"temps":"Carême","semaine":2,"annee":"A","psautier":2,"propre":false,"facultatives":["Bienheureuse Isabelle de France, sœur de saint Louis, vierge"]},
 "2032-02-25": {"nom":"Mercredi de la deuxième semaine de Carême","rang":"férie","couleurs":["violet"],"temps":"Carême","semaine":2,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-02-26": {"nom":"Jeudi de la deuxième semaine de Carême","rang":"férie","couleurs":["violet"],"temps":"Carême","semaine":2,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
