@@ -36,7 +36,7 @@ Rien à installer : un fichier par calendrier et par année, dans `donnees/`.
 | `annee` | L'année des lectures du dimanche : A, B ou C |
 | `psautier` | La semaine du psautier, de 1 à 4 (0 : sans objet) |
 | `propre` | Vrai si la célébration est propre au diocèse ou au pays |
-| `facultatives` | Ce qu'on peut célébrer à la place |
+| `facultatives` | Les mémoires facultatives du jour, et la dédicace des églises dont la date est inconnue. En Carême, on ne peut en prendre que la prière d'ouverture |
 
 ## Utiliser le moteur
 

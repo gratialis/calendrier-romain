@@ -175,4 +175,5 @@ test("le Jeudi saint : blanc, Triduum pascal, comme le Vendredi saint", () => {
 
 test("saint Grégoire de Nazianze, pas « Naziance »", () => {
   assert.match(jourLisible(jours.france?.["2026-01-02"] ?? [], []).nom, /Nazianze/);
+  assert.deepEqual(jourLisible(jours.france?.["2026-06-09"] ?? [], []).facultatives, ["Saint Ephrem, diacre et docteur de l’Église"]);
 });

@@ -159,7 +159,7 @@
 "2032-06-06": {"nom":"Dixième dimanche du Temps Ordinaire","rang":"dimanche","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-06-07": {"nom":"Lundi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-06-08": {"nom":"Saint Médard, évêque de Noyon","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":true,"facultatives":[]},
-"2032-06-09": {"nom":"Mercredi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":["Saint Ephrem, diacre et docteur de l’Église,"]},
+"2032-06-09": {"nom":"Mercredi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":["Saint Ephrem, diacre et docteur de l’Église"]},
 "2032-06-10": {"nom":"Jeudi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-06-11": {"nom":"Saint Barnabé, apôtre","rang":"mémoire","couleurs":["rouge"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},
 "2032-06-12": {"nom":"Samedi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"A","psautier":2,"propre":false,"facultatives":[]},

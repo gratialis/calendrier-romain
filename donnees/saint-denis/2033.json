@@ -158,7 +158,7 @@
 "2033-06-06": {"nom":"Bienheureuse Vierge Marie, Mère de l’Église","rang":"mémoire","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"B","psautier":2,"propre":false,"facultatives":[]},
 "2033-06-07": {"nom":"Mardi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"B","psautier":2,"propre":false,"facultatives":["Bienheureuse Marie-Thérèse de Soubiran, vierge"]},
 "2033-06-08": {"nom":"Mercredi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"B","psautier":2,"propre":false,"facultatives":[]},
-"2033-06-09": {"nom":"Jeudi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"B","psautier":2,"propre":false,"facultatives":["Saint Ephrem, diacre et docteur de l’Église,"]},
+"2033-06-09": {"nom":"Jeudi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"B","psautier":2,"propre":false,"facultatives":["Saint Ephrem, diacre et docteur de l’Église"]},
 "2033-06-10": {"nom":"Vendredi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"B","psautier":2,"propre":false,"facultatives":[]},
 "2033-06-11": {"nom":"Dédicace de la cathédrale de Saint-Denis","rang":"fête","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"B","psautier":2,"propre":true,"facultatives":[]},
 "2033-06-12": {"nom":"La Sainte Trinité","rang":"solennité","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":11,"annee":"B","psautier":3,"propre":false,"facultatives":[]},

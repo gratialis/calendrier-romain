@@ -158,7 +158,7 @@
 "2031-06-06": {"nom":"Vendredi de la neuvième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":9,"annee":"C","psautier":1,"propre":false,"facultatives":["Saint Norbert, évêque","Bienheureux Bertrand d’Aquilée, évêque"]},
 "2031-06-07": {"nom":"Samedi de la neuvième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":9,"annee":"C","psautier":1,"propre":false,"facultatives":[]},
 "2031-06-08": {"nom":"La Sainte Trinité","rang":"solennité","couleurs":["blanc"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
-"2031-06-09": {"nom":"Lundi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":["Saint Ephrem, diacre et docteur de l’Église,"]},
+"2031-06-09": {"nom":"Lundi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":["Saint Ephrem, diacre et docteur de l’Église"]},
 "2031-06-10": {"nom":"Mardi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
 "2031-06-11": {"nom":"Saint Barnabé, apôtre","rang":"mémoire","couleurs":["rouge"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},
 "2031-06-12": {"nom":"Jeudi de la dixième semaine du Temps Ordinaire","rang":"férie","couleurs":["vert"],"temps":"Temps ordinaire","semaine":10,"annee":"C","psautier":2,"propre":false,"facultatives":[]},

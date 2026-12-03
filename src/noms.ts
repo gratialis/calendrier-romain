@@ -3,6 +3,7 @@
 const RETOUCHES_NOMS_FR: [RegExp, string][] = [
   [/ and /g, " et "], // coquille romcal : « Saints Michel, Gabriel and Raphaël »
   [/\bNaziance\b/g, "Nazianze"],
+  [/, (\(†)/, " $1"], // « Saint Ephrem, diacre et docteur de l’Église, († 373) »
   [/\bvierge Marie\b/g, "Vierge Marie"], // la Vierge Marie, pas une sainte vierge
   [/^(\d+) décembre$/, "$1 décembre, férie de l’Avent"], // féries privilégiées du 17 au 24 décembre
   [/^(\d+) janvier$/, "$1 janvier, temps de Noël"], // féries entre le 1er janvier et l'Épiphanie
